@@ -25,7 +25,7 @@
 
 ### 🚦 桌面小挂件 · Desktop Widget
 
-- **[像素状态灯 · Pixel Signal](https://github.com/bymayrian/pixel-signal)** — 给 AI Agent 用的跨平台像素风桌面信号灯（macOS / Windows / Linux），像素光影随真实时间流转。<br><sub>Cross-platform pixel-art desktop status light for AI agents, with shadows that shift throughout the day.</sub>
+- **[像素状态灯 · Pixel Signal](https://github.com/bymayrian/pixel-signal)** — 专为 Grok Bot 打造的跨平台像素风桌面信号灯（macOS / Windows / Linux），像素光影随真实时间流转。<br><sub>Cross-platform pixel-art desktop status light built specifically for Grok Bot, with shadows that shift throughout the day.</sub>
 
 <p align="center">
   <a href="https://github.com/bymayrian/pixel-signal">
